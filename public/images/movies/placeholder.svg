@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" width="400" height="560">
+  <rect width="400" height="560" fill="#15151f"/>
+  <circle cx="200" cy="260" r="70" fill="#e50914" opacity="0.15"/>
+  <text x="200" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" fill="#e50914" opacity="0.8">MF</text>
+  <text x="200" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#9a9ab0">POSTER BELUM ADA</text>
+  <rect x="20" y="20" width="360" height="520" fill="none" stroke="#ffffff" stroke-opacity="0.08" rx="12"/>
+</svg>
