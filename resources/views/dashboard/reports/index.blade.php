@@ -26,10 +26,10 @@
             </p>
         </div>
         <div class="d-flex flex-wrap gap-2">
-            <a href="{{ route('admin.reports.pdf', $filterAktif) }}" class="btn-outline-mf">
+            <a href="{{ route('admin.reports.pdf') }}{{ $queryFilter ? '?' . $queryFilter : '' }}" class="btn-outline-mf">
                 <i class="bi bi-file-earmark-pdf"></i> Unduh PDF
             </a>
-            <a href="{{ route('admin.reports.excel', $filterAktif) }}" class="btn-red">
+            <a href="{{ route('admin.reports.excel') }}{{ $queryFilter ? '?' . $queryFilter : '' }}" class="btn-red">
                 <i class="bi bi-file-earmark-excel"></i> Unduh Excel
             </a>
         </div>

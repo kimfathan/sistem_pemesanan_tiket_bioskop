@@ -291,3 +291,30 @@ docs/PANDUAN-KODE.md           # Penjelasan cara kerja kode (untuk belajar)
 2. **Pembagian modul per mahasiswa** — bagian 7.
 3. **Screenshot alur aplikasi** — beranda → daftar film → pilih kursi → checkout → dashboard kasir → laporan.
 4. **Catatan pengujian** — jalankan `php artisan migrate --seed` lalu coba ketiga role dengan akun di bagian 3.
+
+---
+
+## 9. Git & Repository Online
+
+Proyek ini memakai **Git** (sudah disiapkan commit pertama). Agar memenuhi ketentuan
+"Proyek wajib dikerjakan menggunakan Git dan diunggah ke repositori GitHub / GitLab":
+
+```bash
+# 1. Buat repository baru di GitHub (Public) atau GitLab
+# 2. Hubungkan dan unggah:
+git remote add origin https://github.com/USERNAME/sistem-pemesanan-tiket-bioskop.git
+git branch -M main
+git push -u origin main
+
+# 3. Undang dosen sebagai Collaborator (Settings -> Collaborators) di GitHub,
+#    atau masukkan sebagai Member di GitLab.
+```
+
+Tips agar riwayat commit terlihat jelas sebagai pembagian kerja:
+
+- Hindari satu commit besar untuk semua fitur. Commit per modul, contoh:
+  `feat: modul film, jadwal tayang, dan studio` / `feat: modul transaksi, tiket, dan laporan`.
+- Cantumkan nama anggota pada baris akhir pesan commit agar jelas siapa yang mengerjakan modul tersebut.
+- Gabungkan pull request dari masing-masing anggota ke branch `main`, supaya **Commit History**
+  tetap menunjukkan kontribusi setiap orang.
+
