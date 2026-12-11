@@ -6,7 +6,6 @@
 
     @php
         // Pagination memakai markup Bootstrap 5 (bukan Tailwind bawaan Laravel).
-        \Illuminate\Pagination\Paginator::useBootstrapFive();
 
         // Filter yang sedang aktif, dibersihkan dari nilai kosong supaya filter
         // ikut terbawa saat membuka tautan unduh PDF / Excel.

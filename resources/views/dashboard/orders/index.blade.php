@@ -4,11 +4,6 @@
 
 @section('content')
 
-    @php
-        // Pagination memakai markup Bootstrap 5 (bukan Tailwind bawaan Laravel).
-        \Illuminate\Pagination\Paginator::useBootstrapFive();
-    @endphp
-
     {{-- ================= HEADER HALAMAN ================= --}}
     <div class="admin-topbar">
         <div>
