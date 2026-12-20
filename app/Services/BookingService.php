@@ -59,7 +59,7 @@ class BookingService
 
         // DB::transaction = semua query di dalam Closure akan commit bersama-sama.
         // Kalau ada exception, semua perubahan otomatis di-rollback.
-        return DB::transaction(function () use ($user, $showtime, $seatIds, $promoCode, $note) {
+        return DB::transaction(function () use ($user, $showtime, $seatIds, $promoCode, $note) { 
             // 1. Kunci baris kursi yang dipilih supaya tidak ada dua orang membeli kursi yang sama
             //    secara bersamaan (baris database dikunci sampai transaction selesai).
             $seats = Seat::whereIn('id', $seatIds)
